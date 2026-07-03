@@ -1,0 +1,4 @@
+normalized_domain,source,status,reason
+login-example.com,proxy_log,suspicious,matches a suspicion rule
+xn--phishing-test.com,email_gateway,suspicious,matches a suspicion rule
+paypa1-login.xyz,email_gateway,suspicious,matches a suspicion rule

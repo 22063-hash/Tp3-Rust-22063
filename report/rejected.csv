@@ -1,0 +1,4 @@
+original_value,source,status,reason
+bad..domain,proxy_log,rejected,domain contains consecutive dots
+-malformed.com,manual,rejected,a label starts or ends with a hyphen
+verylonglabelaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com,dns_log,rejected,a label is longer than 63 characters

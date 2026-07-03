@@ -1,0 +1,11 @@
+[package]
+name = "iocguard"
+version = "0.1.0"
+edition = "2021"
+description = "IOCGuard - a small CLI tool to validate, normalize and classify domain indicators"
+
+[[bin]]
+name = "iocguard"
+path = "src/main.rs"
+
+[dependencies]
